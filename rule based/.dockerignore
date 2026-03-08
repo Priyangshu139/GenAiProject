@@ -1,0 +1,21 @@
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Python
+backend/__pycache__/
+backend/*.py[cod]
+backend/*$py.class
+backend/venv/
+backend/.venv/
+
+# Env & Misc
+**/.env
+**/.env.*
+**/.git
+**/.DS_Store
+**/.vscode
+**/.idea
+docker-compose.override.yml

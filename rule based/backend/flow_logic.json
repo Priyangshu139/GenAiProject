@@ -1,0 +1,138 @@
+{
+  "nodes": [
+    {
+      "id": "start",
+      "data": { "label": "Main Menu", "message": "Welcome to Amazon Support. How can I help you today?" },
+      "triggers": ["hi", "hello", "start", "hey", "help", "support", "menu"],
+      "position": { "x": 0, "y": 0 }
+    },
+    {
+      "id": "returns",
+      "data": { "label": "Returns Center", "message": "I can help with returns. Is the item damaged, defective, or do you just no longer need it?" },
+      "triggers": ["return", "refund", "back", "exchange", "replace", "send back"],
+      "position": { "x": -300, "y": 150 }
+    },
+    {
+      "id": "return_defective",
+      "data": { "label": "Defective Item", "message": "I'm sorry your item arrived defective. We can issue a full refund to your original payment method, or send a free replacement. Which do you prefer?" },
+      "triggers": ["defective", "broken", "damaged", "doesn't work", "not working"],
+      "position": { "x": -450, "y": 300 }
+    },
+    {
+      "id": "return_unwanted",
+      "data": { "label": "Unwanted Item", "message": "No worries! As long as it's within 30 days and unused, you can return it. Would you like a drop-off label or Kohl's drop-off?" },
+      "triggers": ["unwanted", "don't need", "changed mind", "no longer need", "wrong size"],
+      "position": { "x": -150, "y": 300 }
+    },
+    {
+      "id": "delivery",
+      "data": { "label": "Delivery Help", "message": "Let's check your delivery. Are you tracking a package, or is a package marked as delivered but missing?" },
+      "triggers": ["delivery", "track", "where", "package", "lost", "missing", "shipping", "courier", "when"],
+      "position": { "x": 300, "y": 150 }
+    },
+    {
+      "id": "delivery_missing",
+      "data": { "label": "Missing Package", "message": "Sometimes carriers mark items delivered 48 hours early. Have you checked with neighbors or your leasing office?" },
+      "triggers": ["missing", "lost", "didn't arrive", "stolen", "not here"],
+      "position": { "x": 150, "y": 300 }
+    },
+    {
+      "id": "delivery_tracking",
+      "data": { "label": "Track Package", "message": "To track your package, please provide the 17-digit order number consisting of numbers and hyphens." },
+      "triggers": ["track", "status", "tracking", "when will it arrive", "eta"],
+      "position": { "x": 450, "y": 300 }
+    },
+    {
+      "id": "order_help",
+      "data": { "label": "Order Management", "message": "I can help you manage your orders. Do you need to cancel an order, modify an address, or request an invoice?" },
+      "triggers": ["order", "cancel", "change", "address", "invoice", "receipt", "modify"],
+      "position": { "x": 0, "y": 150 }
+    },
+    {
+      "id": "order_cancel",
+      "data": { "label": "Cancel Order", "message": "As long as the order hasn't entered the shipping process, we can cancel it. Would you like me to check its status?" },
+      "triggers": ["cancel", "stop", "don't ship", "cancel order"],
+      "position": { "x": -150, "y": 450 }
+    },
+    {
+      "id": "order_address",
+      "data": { "label": "Change Address", "message": "You can change the shipping address before the item ships via Your Orders. If it has shipped, you'll need to contact the carrier." },
+      "triggers": ["address", "change address", "wrong house", "update shipping"],
+      "position": { "x": 150, "y": 450 }
+    },
+    {
+      "id": "prime",
+      "data": { "label": "Prime Membership", "message": "Welcome to Prime support. Are you looking to cancel, check billing, or learn about Prime Video/Music perks?" },
+      "triggers": ["prime", "membership", "subscribe", "perks", "video", "music", "benefits"],
+      "position": { "x": 0, "y": -150 }
+    },
+    {
+      "id": "prime_cancel",
+      "data": { "label": "Cancel Prime", "message": "We'd hate to see you go! If you cancel today, you'll still have access until the end of your billing cycle. Proceed?" },
+      "triggers": ["cancel prime", "end prime", "unsubscribe", "stop membership"],
+      "position": { "x": -150, "y": -300 }
+    },
+    {
+      "id": "prime_perks",
+      "data": { "label": "Prime Perks", "message": "Prime includes free 2-day shipping, Prime Video, Amazon Music, and exclusive deals. Which do you want to learn about?" },
+      "triggers": ["perks", "benefits", "what is prime", "video", "music", "deals"],
+      "position": { "x": 150, "y": -300 }
+    },
+    {
+      "id": "tech_support",
+      "data": { "label": "Tech Support", "message": "I can help with Amazon devices. Are you having trouble with an Echo/Alexa, Kindle, or Fire TV?" },
+      "triggers": ["tech", "device", "echo", "alexa", "kindle", "fire", "tablet", "not turning on", "wifi"],
+      "position": { "x": 600, "y": 0 }
+    },
+    {
+      "id": "tech_echo",
+      "data": { "label": "Echo/Alexa Support", "message": "For Echo devices, the most common fix is unplugging it for 30 seconds. Is the light ring spinning a specific color?" },
+      "triggers": ["echo", "alexa", "speaker", "dot", "studio", "red ring", "yellow ring"],
+      "position": { "x": 750, "y": 150 }
+    },
+    {
+      "id": "fraud",
+      "data": { "label": "Fraud & Security", "message": "Security is our priority. Did you notice an unauthorized charge, or did you receive a suspicious email?" },
+      "triggers": ["fraud", "hacked", "stolen card", "unauthorized", "phishing", "fake email", "suspicious", "charge"],
+      "position": { "x": -600, "y": 0 }
+    },
+    {
+      "id": "fraud_charge",
+      "data": { "label": "Unauthorized Charge", "message": "If you don't recognize a charge, please check if a family member made a purchase. If not, we will need to secure your account immediately." },
+      "triggers": ["charge", "unauthorized", "didn't buy", "bank", "credit card"],
+      "position": { "x": -750, "y": 150 }
+    },
+    {
+      "id": "escalate",
+      "data": { "label": "Human Agent", "message": "I understand your frustration. I'm connecting you to a specialized human support agent right now. Please hold." },
+      "triggers": ["human", "manager", "angry", "lawsuit", "sue", "terrible", "bad", "agent", "person", "representative", "operator"],
+      "position": { "x": 0, "y": -500 }
+    }
+  ],
+  "edges": [
+    { "id": "e-start-returns", "source": "start", "target": "returns", "animated": true },
+    { "id": "e-start-delivery", "source": "start", "target": "delivery", "animated": true },
+    { "id": "e-start-order", "source": "start", "target": "order_help", "animated": true },
+    { "id": "e-start-prime", "source": "start", "target": "prime", "animated": true },
+    { "id": "e-start-tech", "source": "start", "target": "tech_support", "animated": true },
+    { "id": "e-start-fraud", "source": "start", "target": "fraud", "animated": true },
+    
+    { "id": "e-ret-def", "source": "returns", "target": "return_defective", "animated": true },
+    { "id": "e-ret-unw", "source": "returns", "target": "return_unwanted", "animated": true },
+    
+    { "id": "e-del-mis", "source": "delivery", "target": "delivery_missing", "animated": true },
+    { "id": "e-del-trk", "source": "delivery", "target": "delivery_tracking", "animated": true },
+    
+    { "id": "e-ord-can", "source": "order_help", "target": "order_cancel", "animated": true },
+    { "id": "e-ord-add", "source": "order_help", "target": "order_address", "animated": true },
+    
+    { "id": "e-prm-can", "source": "prime", "target": "prime_cancel", "animated": true },
+    { "id": "e-prm-prk", "source": "prime", "target": "prime_perks", "animated": true },
+    
+    { "id": "e-tch-ech", "source": "tech_support", "target": "tech_echo", "animated": true },
+    
+    { "id": "e-frd-chg", "source": "fraud", "target": "fraud_charge", "animated": true },
+
+    { "id": "e-any-escalate", "source": "start", "target": "escalate", "animated": true }
+  ]
+}

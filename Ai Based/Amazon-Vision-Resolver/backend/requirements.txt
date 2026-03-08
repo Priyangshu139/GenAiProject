@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+langchain
+langchain-core
+langchain-google-genai
+langgraph
+chromadb
+requests
+python-dotenv
+google-generativeai
